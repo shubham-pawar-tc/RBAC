@@ -1,0 +1,58 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-100">
+
+ <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+
+  <h1 class="text-3xl font-bold mb-6 text-center">
+   Signup
+  </h1>
+
+  <form (ngSubmit)="signup()">
+
+   <input
+   type="text"
+   [(ngModel)]="name"
+   name="name"
+   placeholder="Name"
+   class="w-full border p-3 rounded mb-4">
+
+   <input
+   type="email"
+   [(ngModel)]="email"
+   name="email"
+   placeholder="Email"
+   class="w-full border p-3 rounded mb-4">
+
+   <input
+   type="password"
+   [(ngModel)]="password"
+   name="password"
+   placeholder="Password"
+   class="w-full border p-3 rounded mb-4">
+
+   <select
+   [(ngModel)]="role"
+   name="role"
+   class="w-full border p-3 rounded mb-4">
+
+    <option value="employee">
+      Employee
+    </option>
+
+    <option value="manager">
+      Manager
+    </option>
+
+   </select>
+
+   <button
+   class="w-full bg-green-600 text-white p-3 rounded">
+
+    Signup
+
+   </button>
+
+  </form>
+
+ </div>
+
+</div>
